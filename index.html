@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kushum Rana | Portfolio</title>
+
+    <!-- Internal CSS -->
+    <style>
+        /* General body */
+        body {
+            font-family: 'Georgia', serif;
+            background: #1a0d1a; /* deep purple-black background */
+            color: #e0d9f0; /* soft lavender text */
+            margin: 0;
+            line-height: 1.7;
+        }
+
+        /* Header */
+        header {
+            background: #2c0a2c; /* dark purple */
+            color: #ff99ff; /* neon lavender accent */
+            padding: 50px 20px;
+            text-align: center;
+            border-bottom: 3px solid #990099;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 3em;
+            letter-spacing: 2px;
+        }
+
+        header p {
+            margin-top: 5px;
+            font-style: italic;
+        }
+
+        /* Sections */
+        section {
+            max-width: 850px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+
+        h2 {
+            color: #d890ff; /* pastel neon purple */
+            margin-bottom: 20px;
+            border-bottom: 2px solid #990099;
+            padding-bottom: 5px;
+        }
+
+        /* About Section with two images */
+        #about {
+            text-align: center;
+        }
+
+        #image {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-bottom: 20px;
+            flex-wrap: wrap; /* responsive */
+        }
+
+        #image img {
+            width: 180px;
+            height: auto;
+            border-radius: 10px;
+            border: 2px solid #d890ff;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        #image img:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px #d890ff;
+        }
+
+        #about p {
+            max-width: 750px;
+            margin: auto;
+            color: #e0d9f0;
+        }
+
+        /* Project cards */
+        .project {
+            background: #2e1a2e; /* dark purple card */
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 6px solid #d890ff;
+            border-radius: 8px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .project:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(216,144,255,0.7);
+        }
+
+        /* Contact Section */
+        #contact p {
+            margin: 5px 0;
+        }
+
+        a {
+            color: #d890ff;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        /* Footer */
+        footer {
+            background: #2c0a2c;
+            color: #d890ff;
+            text-align: center;
+            padding: 20px;
+            margin-top: 50px;
+            border-top: 3px solid #990099;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Kushum Rana</h1>
+        <p>Web Developer | Designer | Learner</p>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <div id="image">
+            <img src="kushum.jpg" alt="Kushum Rana Photo 1">
+            <img src="kushum2.jpg" alt="Kushum Rana Photo 2">
+        </div>
+        <p>Hello! I'm Kushum Rana, a passionate beginner web developer. I enjoy learning HTML, CSS, and JavaScript, building small projects, and exploring new technologies. This is my personal portfolio website showcasing my work and skills.</p>
+    </section>
+
+    <section id="projects">
+        <h2>Projects</h2>
+
+        <div class="project">
+            <h3>Project 1: Personal Blog</h3>
+            <p>This is an example project showing my early work in web development. I plan to add more details and live links soon.</p>
+        </div>
+
+        <div class="project">
+            <h3>Project 2: Portfolio Mini-site</h3>
+            <p>Another example project with a simple layout. GitHub links and images will be added in future updates.</p>
+        </div>
+
+    </section>
+
+    <section id="contact">
+        <h2>Contact</h2>
+        <p>Email: kushumrana04@gmail.com</p>
+        <p>GitHub: <a href="https://github.com/kushum-coder" target="_blank">kushum-coder</a></p>
+    </section>
+
+    <footer>
+        <p>© 2025 Kushum Rana. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
